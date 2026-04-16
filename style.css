@@ -1,0 +1,28 @@
+/* Sfondo generale della pagina */
+body {
+  background-color: #95bee6;
+}
+
+/* Altezza uniforme per le immagini delle card */
+.book-image {
+  height: 320px;
+  object-fit: cover;
+}
+
+/* La card occupa tutta l'altezza disponibile */
+.book-card {
+  height: 100%;
+}
+
+/* Piccola personalizzazione del box carrello */
+.cart-box {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  position: sticky;
+  top: 20px;
+}
+
+/* Titolo del libro con altezza minima, cosi le card restano piu ordinate */
+.book-title {
+  min-height: 48px;
+}

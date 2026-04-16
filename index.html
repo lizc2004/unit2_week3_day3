@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Libreria Online</title>
+
+    <!-- Collego Bootstrap 5 tramite CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Collego il mio file CSS -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Contenitore principale della pagina -->
+    <div class="container py-4">
+      <!-- Titolo della pagina -->
+      <header class="text-center mb-4">
+        <h1 class="fw-bold">La Mia Libreria</h1>
+      </header>
+
+      <!-- Riga principale: a sinistra i libri, a destra il carrello -->
+      <div class="row g-4">
+        <!-- Colonna dei libri -->
+        <div class="col-12 col-lg-9">
+          <h2 class="h4 mb-3">Catalogo Libri</h2>
+
+          <!-- Messaggio iniziale mentre i dati devono ancora arrivare -->
+          <div id="loading-message" class="alert alert-info">
+            Caricamento libri in corso...
+          </div>
+
+          <!-- Messaggio di errore, all'inizio nascosto -->
+          <div id="error-message" class="alert alert-danger d-none">
+            Si e verificato un errore durante il caricamento dei libri.
+          </div>
+
+          <!-- Qui dentro JavaScript inserirà tutte le card -->
+          <div id="books-row" class="row g-4"></div>
+        </div>
+
+        <!-- Colonna del carrello -->
+        <div class="col-12 col-lg-3">
+          <div class="cart-box p-3 rounded shadow-sm">
+            <h2 class="h4">Carrello</h2>
+            <p class="text-muted small">
+              I libri aggiunti restano salvati nel browser.
+            </p>
+
+            <!-- Lista dei prodotti del carrello -->
+            <ul id="cart-list" class="list-group mb-3"></ul>
+
+            <!-- Totale degli articoli -->
+            <p class="mb-0 fw-semibold">
+              Totale articoli:
+              <span id="cart-count">0</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collego il file JavaScript -->
+    <script src="./script.js"></script>
+  </body>
+</html>
